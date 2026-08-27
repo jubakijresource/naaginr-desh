@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Naagin'r Desh</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="game-wrap">
+      <canvas id="game-canvas" width="768" height="512"></canvas>
+      <div id="hud">
+        <div id="hud-score">Score: 0</div>
+        <div id="hud-lives">Lives: ♥♥♥</div>
+        <div id="hud-level">Gram Banglar Math</div>
+        <div id="hud-status">
+          <div id="hud-boost" class="hidden">⚡ Cha Boost!</div>
+          <div id="hud-shield" class="hidden">🛡️ Doi Shield</div>
+        </div>
+      </div>
+      <div id="overlay">
+        <div id="overlay-inner">
+          <h1>নাগিনীর দেশ</h1>
+          <h2>Naagin'r Desh</h2>
+          <p id="overlay-msg">Arrow keys / WASD to move. Eat, grow, don't bite yourself.</p>
+          <p id="overlay-sub">Press Space or Enter to start</p>
+          <div id="skin-picker">
+            <div id="skin-picker-label">Snake Skin</div>
+            <div id="skin-list"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
