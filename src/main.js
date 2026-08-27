@@ -74,7 +74,7 @@ function renderSkinPicker() {
     const unlocked = saveData.unlockedSkins.includes(skin.id);
     const el = document.createElement('div');
     el.className = 'skin-swatch' + (skin.id === saveData.selectedSkin ? ' selected' : '') + (unlocked ? '' : ' locked');
-    el.style.backgroundImage = `url(${skin.texture})`;
+    el.style.backgroundImage = `url(${assetUrl(skin.texture)})`;
     el.title = unlocked ? skin.name : `${skin.name} — clear ${LEVELS[skin.unlockLevelIndex]?.name || '?'} to unlock`;
     if (!unlocked) {
       const lock = document.createElement('div');
