@@ -1,4 +1,4 @@
-import { CELL_SIZE } from '../config.js';
+import { CELL_SIZE, assetUrl } from '../config.js';
 import { randomEmptyCell, sameCell } from './Grid.js';
 
 const IMG_CACHE = {};
@@ -6,7 +6,7 @@ function getImg(src) {
   if (!src) return null;
   if (!IMG_CACHE[src]) {
     const img = new Image();
-    img.src = src;
+    img.src = assetUrl(src);
     IMG_CACHE[src] = img;
   }
   return IMG_CACHE[src];

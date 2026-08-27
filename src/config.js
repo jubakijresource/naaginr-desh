@@ -110,3 +110,11 @@ export const SKINS = [
   { id: 'nodi', name: 'Nodi Teal', texture: '/assets/snake_skin_kantha_teal.jpg', unlockLevelIndex: 0 },
   { id: 'rajkonna', name: 'Rajkonna Royal', texture: '/assets/snake_skin_kantha_royal.jpg', unlockLevelIndex: 1 },
 ];
+
+// Asset paths above are authored root-absolute ('/assets/...'). When the game is served
+// from a subpath (GitHub Pages project site) that would resolve against the domain root
+// and 404, so every runtime image load resolves through here against Vite's BASE_URL.
+export function assetUrl(path) {
+  if (!path) return path;
+  return import.meta.env.BASE_URL.replace(/\/$/, '') + '/' + path.replace(/^\//, '');
+}

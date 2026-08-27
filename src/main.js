@@ -1,7 +1,7 @@
 import {
   CANVAS_W, CANVAS_H, CELL_SIZE,
   START_MOVES_PER_SEC, MAX_MOVES_PER_SEC, SPEED_STEP, SPEED_STEP_EVERY,
-  START_LIVES, LEVELS, SNAKE_SKIN_TEXTURE, SKINS,
+  START_LIVES, LEVELS, SNAKE_SKIN_TEXTURE, SKINS, assetUrl,
 } from './config.js';
 import { Snake } from './core/Snake.js';
 import { PickupManager } from './core/PickupManager.js';
@@ -43,7 +43,7 @@ const SKIN_IMAGE_CACHE = {};
 function getSkinImage(src) {
   if (!SKIN_IMAGE_CACHE[src]) {
     const img = new Image();
-    img.src = src;
+    img.src = assetUrl(src);
     SKIN_IMAGE_CACHE[src] = img;
   }
   return SKIN_IMAGE_CACHE[src];
@@ -105,7 +105,7 @@ const BG_CACHE = {};
 function getBgImage(src) {
   if (!BG_CACHE[src]) {
     const img = new Image();
-    img.src = src;
+    img.src = assetUrl(src);
     BG_CACHE[src] = img;
   }
   return BG_CACHE[src];

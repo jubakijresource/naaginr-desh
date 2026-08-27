@@ -1,11 +1,11 @@
-import { GRID_COLS, GRID_ROWS, CELL_SIZE } from '../config.js';
+import { GRID_COLS, GRID_ROWS, CELL_SIZE, assetUrl } from '../config.js';
 
 const TIGER_SPRITE = '/assets/hazard_tiger.png';
 let tigerImg = null;
 function getTigerImg() {
   if (!tigerImg) {
     tigerImg = new Image();
-    tigerImg.src = TIGER_SPRITE;
+    tigerImg.src = assetUrl(TIGER_SPRITE);
   }
   return tigerImg;
 }
